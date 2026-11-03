@@ -3,6 +3,16 @@
 # BeyondGRQNMs
 Shifts and fits to various beyond-GR quasinormal mode frequencies
 
+## Johannsen-Psaltis QNMs
+The JPFitCoeffs.csv file contains the fit coefficients to the shifts of the gravitational JP QNMs. In the csv, the $\ell, m, n$ of each mode is given, and then whether the
+fit coefficients correspond to the even or odd parity correction. Then it specifies whether the fit coefficients correspond to the fit for the real or imaginary part of the QNM shift. Then are the coefficients $a_i$ for $i=0,...9$. The fit is given by
+
+$$\omega_{Re/Im}^{(1)}=\sum_{k=0}^9 a_k (\log(1-\chi^2))^k$$
+
+where $\chi$ is the dimensionless spin. For sub-near-extremal spins, these fits have errors $\sim 10^{-3}$. They may be a lot worse nearing extremality. 
+
+The JPShifts folder has the raw numerical results for the QNMs by mode. The shifts were computed from $\chi\in(0,.99]$ in increments of $.01$ for all the modes. In the NearExtremal folder, the computations are pushed to near-extremal spins as far as reasonably allowed, with the max varying mode by mode. 
+
 ## Linearized Johannsen-Psaltis QNMs
 These QNM shifts are for Johannsen-Psaltis (JP) black holes [[1]](#1), linearized in the spin $\chi$ as calculated by  [[2]](#2). As such, the JP QNM frequencies linearized in spin are given by 
 
