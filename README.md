@@ -13,6 +13,8 @@ where $\chi$ is the dimensionless spin. For sub-near-extremal spins, these fits 
 
 The JPShifts folder has the raw numerical results for the QNMs by mode. The shifts were computed from $\chi\in(0,.99]$ in increments of $.01$ for all the modes. In the NearExtremal folder, the computations are pushed to near-extremal spins as far as reasonably allowed, with the max varying mode by mode. 
 
+The Eikonal folder contains the shifts to the real and imaginary parts of the JP QNMs as per the eikonal approximation for equatorial modes.
+
 ## Linearized Johannsen-Psaltis QNMs
 These QNM shifts are for Johannsen-Psaltis (JP) black holes [[1]](#1), linearized in the spin $\chi$ as calculated by  [[2]](#2). As such, the JP QNM frequencies linearized in spin are given by 
 
